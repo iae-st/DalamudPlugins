@@ -3,7 +3,7 @@
     "Author": "iae-st",
     "Name": "BGM Split",
     "InternalName": "BgmSplit",
-    "AssemblyVersion": "1.1.1.0",
+    "AssemblyVersion": "1.1.2.0",
     "Description": "Takes the BGM out of the game's own sound and plays it through a separate player app, so OBS can keep it in your VOD and out of your live stream.\n\nType /bgmsplit to open the settings. See the project page for the OBS setup.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/iae-st/BgmSplit",
@@ -22,10 +22,10 @@
     "IconUrl": "https://raw.githubusercontent.com/iae-st/BgmSplit/master/images/icon.png",
     "Punchline": "Put the game's BGM on its own audio source for OBS.",
     "AcceptsFeedback": true,
-    "LastUpdate": 1798045499,
-    "Changelog": "**Full Changelog**: https://github.com/iae-st/BgmSplit/compare/v1.1.0...v1.1.1",
-    "DownloadLinkInstall": "https://github.com/iae-st/BgmSplit/releases/download/v1.1.1/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/iae-st/BgmSplit/releases/download/v1.1.1/latest.zip",
-    "DownloadLinkTesting": "https://github.com/iae-st/BgmSplit/releases/download/v1.1.1/latest.zip"
+    "LastUpdate": 1798055940,
+    "Changelog": "**Full Changelog**: https://github.com/iae-st/BgmSplit/compare/v1.1.1...v1.1.2",
+    "DownloadLinkInstall": "https://github.com/iae-st/BgmSplit/releases/download/v1.1.2/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/iae-st/BgmSplit/releases/download/v1.1.2/latest.zip",
+    "DownloadLinkTesting": "https://github.com/iae-st/BgmSplit/releases/download/v1.1.2/latest.zip"
   }
 ]
